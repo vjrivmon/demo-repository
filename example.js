@@ -1,6 +1,6 @@
 // Example file for demo purposes
 function greet(name) {
-    return `Hello, ${name}!`;
+    return `Hola, ${name}!`;
 }
 
 module.exports = { greet };
